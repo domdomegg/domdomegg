@@ -116,6 +116,7 @@ jobs:
             domdomegg/jimp-1325-mre
             domdomegg/typescript-webapp-template
             domdomegg/google-client-id-lookup
+            domdomegg/wake-word-tester
             domdomegg/airtable-mcp-server
             domdomegg/computer-use-mcp
             domdomegg/controller-tutor
@@ -148,6 +149,7 @@ jobs:
             domdomegg/optoma-ir-to-nec
             domdomegg/typescript-webapp-template
             domdomegg/google-client-id-lookup
+            domdomegg/wake-word-tester
             domdomegg/just-one-ai-webapp
           FILES: |
             file-sync/node-gh-pages.yaml=.github/workflows/ci.yaml
