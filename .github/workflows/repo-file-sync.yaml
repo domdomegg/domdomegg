@@ -117,6 +117,7 @@ jobs:
             domdomegg/typescript-webapp-template
             domdomegg/google-client-id-lookup
             domdomegg/wake-word-tester
+            domdomegg/wake-word-recorder
             domdomegg/airtable-mcp-server
             domdomegg/computer-use-mcp
             domdomegg/controller-tutor
@@ -150,6 +151,7 @@ jobs:
             domdomegg/typescript-webapp-template
             domdomegg/google-client-id-lookup
             domdomegg/wake-word-tester
+            domdomegg/wake-word-recorder
             domdomegg/just-one-ai-webapp
           FILES: |
             file-sync/node-gh-pages.yaml=.github/workflows/ci.yaml
